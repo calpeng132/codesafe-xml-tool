@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1b1a17"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0e7a5f"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="640" fill="#fafaf8"/>
+  <text x="60" y="64" font-size="26" font-weight="600" fill="#1b1a17" font-family="Noto Serif SC, STZhongsong, SimSun, serif">码上放心出库 XML 工具 · 工作流程</text>
+  <text x="60" y="92" font-size="13" fill="#6d6a63">所有校验在生成前完成；原文件永远不被覆盖，修改前自动备份</text>
+
+  <!-- 泳道：新建 -->
+  <text x="60" y="150" font-size="15" font-weight="600" fill="#0e7a5f">页面一 · 新建（从零做出库文件）</text>
+  <line x1="60" y1="162" x2="1140" y2="162" stroke="#0e7a5f" stroke-width="1"/>
+
+  <rect x="60" y="185" width="190" height="92" fill="#ffffff" stroke="#1b1a17" stroke-width="1"/>
+  <text x="155" y="216" font-size="14" font-weight="600" fill="#1b1a17" text-anchor="middle">填单据信息</text>
+  <text x="155" y="240" font-size="12" fill="#6d6a63" text-anchor="middle">单号必填 · 时间点「现在」</text>
+  <text x="155" y="260" font-size="12" fill="#6d6a63" text-anchor="middle">终端号SN可配置（界面修改自动记忆）</text>
+
+  <rect x="330" y="185" width="230" height="92" fill="#ffffff" stroke="#1b1a17" stroke-width="1"/>
+  <text x="445" y="216" font-size="14" font-weight="600" fill="#1b1a17" text-anchor="middle">录入追溯码</text>
+  <text x="445" y="240" font-size="12" fill="#6d6a63" text-anchor="middle">手动粘贴 / 生成模板填写</text>
+  <text x="445" y="260" font-size="12" fill="#6d6a63" text-anchor="middle">药厂赋码表(J列)直接导入</text>
+
+  <rect x="640" y="185" width="200" height="92" fill="#ffffff" stroke="#1b1a17" stroke-width="1"/>
+  <text x="740" y="216" font-size="14" font-weight="600" fill="#1b1a17" text-anchor="middle">自动校验</text>
+  <text x="740" y="240" font-size="12" fill="#6d6a63" text-anchor="middle">20位数字 · 无重复</text>
+  <text x="740" y="260" font-size="12" fill="#6d6a63" text-anchor="middle">有错指明第几个码</text>
+
+  <rect x="920" y="185" width="220" height="92" fill="#eef4f1" stroke="#0e7a5f" stroke-width="1.5"/>
+  <text x="1030" y="216" font-size="14" font-weight="600" fill="#0e7a5f" text-anchor="middle">生成新 XML</text>
+  <text x="1030" y="240" font-size="12" fill="#6d6a63" text-anchor="middle">UTF-8 带BOM · CRLF</text>
+  <text x="1030" y="260" font-size="12" fill="#6d6a63" text-anchor="middle">SalesWareHouseOut_单号.xml</text>
+
+  <line x1="250" y1="231" x2="322" y2="231" stroke="#1b1a17" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="560" y1="231" x2="632" y2="231" stroke="#1b1a17" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="840" y1="231" x2="912" y2="231" stroke="#1b1a17" stroke-width="1.2" marker-end="url(#arr)"/>
+  <!-- 校验失败回路 -->
+  <path d="M 740 285 L 740 320 L 445 320 L 445 285" fill="none" stroke="#8a3b2e" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="592" y="336" font-size="12" fill="#8a3b2e" text-anchor="middle">校验不通过 · 改到全绿才放行</text>
+
+  <!-- 泳道：修改 -->
+  <text x="60" y="400" font-size="15" font-weight="600" fill="#0e7a5f">页面二 · 修改（在已有文件上改）</text>
+  <line x1="60" y1="412" x2="1140" y2="412" stroke="#0e7a5f" stroke-width="1"/>
+
+  <rect x="60" y="435" width="190" height="92" fill="#ffffff" stroke="#1b1a17" stroke-width="1"/>
+  <text x="155" y="466" font-size="14" font-weight="600" fill="#1b1a17" text-anchor="middle">选择已有 XML</text>
+  <text x="155" y="490" font-size="12" fill="#6d6a63" text-anchor="middle">读出家底：码数/单号</text>
+  <text x="155" y="510" font-size="12" fill="#6d6a63" text-anchor="middle">时间/终端号/编码</text>
+
+  <rect x="330" y="435" width="230" height="92" fill="#ffffff" stroke="#1b1a17" stroke-width="1"/>
+  <text x="445" y="466" font-size="14" font-weight="600" fill="#1b1a17" text-anchor="middle">改属性（可留空）</text>
+  <text x="445" y="490" font-size="12" fill="#6d6a63" text-anchor="middle">换单号 / 改时间</text>
+  <text x="445" y="510" font-size="12" fill="#6d6a63" text-anchor="middle">留空 = 保留原值</text>
+
+  <rect x="640" y="435" width="200" height="92" fill="#ffffff" stroke="#1b1a17" stroke-width="1"/>
+  <text x="740" y="459" font-size="14" font-weight="600" fill="#1b1a17" text-anchor="middle">追溯码三选一</text>
+  <text x="740" y="481" font-size="12" fill="#6d6a63" text-anchor="middle">不改码（只改属性）</text>
+  <text x="740" y="500" font-size="12" fill="#6d6a63" text-anchor="middle">手动改（自动载入现有码）</text>
+  <text x="740" y="519" font-size="12" fill="#6d6a63" text-anchor="middle">批量替换（Excel 导入）</text>
+
+  <rect x="920" y="435" width="220" height="92" fill="#eef4f1" stroke="#0e7a5f" stroke-width="1.5"/>
+  <text x="1030" y="459" font-size="14" font-weight="600" fill="#0e7a5f" text-anchor="middle">备份 → 生成修改件</text>
+  <text x="1030" y="481" font-size="12" fill="#6d6a63" text-anchor="middle">先备份：带时间戳+原码数</text>
+  <text x="1030" y="500" font-size="12" fill="#6d6a63" text-anchor="middle">再输出：原名_v2.xml</text>
+  <text x="1030" y="519" font-size="12" fill="#6d6a63" text-anchor="middle">生成后自动复核</text>
+
+  <line x1="250" y1="481" x2="322" y2="481" stroke="#1b1a17" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="560" y1="481" x2="632" y2="481" stroke="#1b1a17" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="840" y1="481" x2="912" y2="481" stroke="#1b1a17" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- 底部提示 -->
+  <line x1="60" y1="580" x2="1140" y2="580" stroke="#d8d5cd" stroke-width="1"/>
+  <text x="60" y="610" font-size="12.5" fill="#6d6a63">安全设计：修改只读原文件、输出新文件，原件全程不动；每次备份互不覆盖；生成后工具自检（码数、单号、编码）通过才提示成功。</text>
+</svg>
